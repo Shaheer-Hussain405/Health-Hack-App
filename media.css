@@ -1,0 +1,168 @@
+@media (min-width: 1200px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl {
+        max-width: 1270px !important;
+    }
+}
+@media (min-width: 768px) and (max-width:992px) {
+    .container, .container-md, .container-sm {
+        max-width: 919px !important;
+    }
+}
+@media (min-width: 992px) and (max-width:1199px) {
+    .container, .container-lg, .container-md, .container-sm {
+        max-width: 1139px !important;
+    }
+}
+
+
+/* laptop port  */
+
+@media only screen and (min-width: 0) and (max-width:992px) {
+    .hyper-para {
+        padding: 0 8rem !important;
+        font-size: 14px;
+    }
+    .Hero::before{
+        right: -46% !important;
+        height: 54rem;
+        width: 54rem;
+    }
+    .mdnavigation{
+        display: none;
+    }
+    .mdsignuptbn{
+        display: none;
+    }
+    .menu-bar i{
+        display: block !important;
+    }
+    .hero-statement{
+        font-size: 27px;
+    }
+    .hero-motivation{
+        font-size: 12px;
+    }
+    .hero-image img{
+        height: 16.5rem;
+    }
+    .cover-name h2{
+        font-size: 20px !important;
+    }
+    .bmi-cover label{
+        display: none !important;
+    }
+    .bmi-cover .cover-name{
+        padding: 0 2rem;
+    }
+    .bmi-result .cover-name{
+        padding: 0 2rem;
+    }
+    .user-data{
+        margin: 0 !important;
+        white-space:wrap;
+    }
+    #height{
+        white-space: nowrap;
+    }
+    #kgMass{
+        white-space: nowrap;
+    }
+    #report{
+        font-size: 20px;
+    }
+}
+
+/* Tablet port  */
+
+@media only screen and (min-width: 0) and (max-width:768px) {
+    .hero-image img{
+        height: 14.5rem;
+    }
+    .Hero::before {
+        right: -60% !important;
+        height: 50rem;
+        width: 50rem;
+    }
+    .hyper-para {
+        padding: 0 3rem !important;
+    }
+    .feature-cards{
+        width: 75%;
+    }
+    .feature-cards h3 {
+        font-size: 17px !important;
+    }
+    #report{
+        font-size: 26px;
+    }
+    #report-stat{
+        font-size: 16px;
+    }
+    .sub-container1 p{
+        font-size: 11px !important;
+    }
+    .sub-container1, .sub-container2{
+        width: 40% !important;
+    }
+    .fa-xmark{
+        transform: translateX(-4rem);
+    }
+    .tooltip-guide{
+        top: 0% !important;
+        right: 50% !important;
+        transform: translateX(50%);
+        font-size: 10px !important;
+    }
+}
+/* mobile port  */
+
+@media screen and (min-width: 0) and (max-width:576px){
+    #report{
+        font-size: 22px;
+    }
+    #report-stat{
+        font-size: 13px;
+    }
+    .Hero::before{
+        right: -23% !important;
+        top: -35%;
+        height: 35rem;
+        width: 34rem;
+    }
+    .hero-statement{
+        text-align: center;
+    }
+    .menu-bar i {
+        font-size: 1rem;
+    }
+    .hyper-para {
+        padding: 0 1rem !important;
+    }
+    .sub-container1{
+        display: none !important;
+    }
+    .sub-container2{
+        width: 50% !important;
+        border-top-left-radius: 8px !important;
+        border-bottom-left-radius: 8px !important;
+    }
+    .fa-xmark{
+        transform: translateX(-10rem);
+    }
+}
+@media screen and (min-width: 0) and (max-width:376px){
+    .sub-container2{
+        scale: 0.89;
+    }
+    .fa-xmark{
+        transform: translate(-12rem, 1.6rem);
+    }
+}
+@media screen and (min-width: 0) and (max-width:296px){
+    .sub-container2{
+        scale: 0.78;
+    }
+    .fa-xmark{
+        transform: translate(-12rem, 2.2rem);
+    }
+}

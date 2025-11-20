@@ -1,0 +1,23 @@
+________________________________________________
+------------------ Health Management  ------------------
+----------------------------------------------------------------
+
+Required Functions = "Categories for health=>descp:fat loss,gain muscle,strength,healthy ; -- Diets => carbs ,energy,protien -- BMI Calculation -- Calories acc: to BMI -- Points Score System -- Login Redirectory" 
+
+Interface = "Most User-Freindly, Graphical Icons, SideBar Migration Menu , Profile Management Section"
+
+
+-------------  Points Score System  ------------------
+
+=> Based On Calories Intake On Given Limit..
+
+-------------  Colors  -----------------
+
+=> Red, Blue , Black  
+
+
+-------------  Fonts  ------------------
+
+=> Bubble_Variation
+
+

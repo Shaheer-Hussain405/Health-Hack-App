@@ -1,0 +1,30 @@
+.signup-move-p{
+    transform: translateX(100%);
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    border-top-left-radius:0;
+    border-bottom-left-radius:0;
+}
+.signup-move-n{
+    transform: translateX(-100%);
+    border-right:none;
+    border-left: 1px solid black;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    border-top-left-radius:8px;
+    border-bottom-left-radius:8px;
+}
+.block{
+    display: block !important;
+}
+.none{
+    display: none !important;
+}
+.scale-1{
+    scale: 1 !important;
+    visibility: visible;
+}
+.scale-0{
+    scale: 0 !important;
+    visibility: hidden;
+}

@@ -1,0 +1,348 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: 'inter' sans-serif; */
+    font-family: "Poppins", sans-serif;
+}
+html {
+    scroll-behavior: smooth !important;
+  }
+/* Background overlay */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);  /* dark blur */
+    backdrop-filter: blur(5px);     /* optional: soft blur */
+    z-index: 999;                   /* below the popup */
+    display: none;
+  }
+.logo span{
+    color :	#81C784;
+    font-family: "beckal" ,sans-serif;
+
+}
+.logo{
+    font-family: "beckal" ,sans-serif;
+}
+.Hero{
+    background-image: url(images/Hero-section.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 478px;
+}
+.navbar{
+    width: 100%;
+}
+.navbar a{
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    transition: scale 100ms ease;
+}
+.navbar a:hover{
+    color :	#81C784;
+    scale: 1.05;
+}
+
+/* Hero-Section  */
+
+.hero-statement{
+    font-weight: 600;
+}
+.hero-statement span{
+    color: #81C784;
+}
+.hero-motivation{
+    color: #fff;
+}
+.starter-operator{
+    background: #81C784;
+    border: none;
+    border-radius: 6px;
+    padding: 0.3rem 1.5rem;
+    color :#000;
+    font-weight: 600;
+    font-size: 16px;
+    width: 9.5rem;
+    transition: all 400ms;
+    white-space: nowrap;
+}
+.starter-operator:hover{
+    background-color: #121212;
+    color: #fff;
+    width: 12rem;
+}
+
+#login-redirect{
+    border: none;
+    outline: none;
+    /* background-color: #4169E1; */
+    background: linear-gradient(to right, 	#558B2F,	#81C784) ;
+    color: #fff ;
+    padding: 0.2rem 0.9rem;
+    border-radius: 6px;
+}
+#login-redirect:hover{
+    background: linear-gradient(to left, #5AC8FA,#4169E1) ;
+}
+.Hero{
+    overflow: hidden;
+    position: relative;
+}
+.user-touch{
+    position: relative;
+    z-index: 25;
+}
+.Hero::before{
+    content: '';
+    position: absolute;
+    right: -21%;
+    top: -74%;
+    width: 57rem;
+    height: 57rem;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    z-index: 1;
+}
+.hero-image figure{
+    transform: translateX(200%);
+    z-index: 12;
+    position: relative;
+    transition: transform 1.4s ease;
+}
+.hero-image img{
+    height: 20rem;
+    animation: salad 6s linear infinite;
+}
+@keyframes salad {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.hyper-txt{
+    color: #000;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.offer-effect{
+    color: #558B2F;
+}
+.what-effect{
+    position: relative;
+    z-index: 21;
+    display: inline-block;
+}
+.what-effect::before{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    background-color: #ff4e2c ;
+    z-index: -6;
+    transition: all 200ms ease;
+}
+.what-effect:hover::before{
+    height: 100%;
+}
+.what-effect:hover{
+    color: #fff;
+}
+.hyper-para{
+    padding: 0 13rem;
+}
+
+/* cards  */
+.feature-cards{
+    border: 2px solid ;
+    border-radius: 32px;
+    width: 15rem;
+    position: relative;
+    overflow: hidden;
+    transition: transform 1.2s ease , scale 300ms ease !important;
+    cursor: pointer;
+    box-shadow: -4px 5px 7px 0px rgba(255, 0, 0, 0.534);
+}
+.feature-cards::before{
+    content: "";
+    position: absolute;
+    height: 17rem;
+    width: 16rem;
+    border-radius: 50%;
+    background-color: #ff4f2c63;
+    top: -137px;
+    left: -35px;
+
+}
+.feature-cards:hover{
+    scale: 1.05;
+    border-color: #558B2F;
+    box-shadow: -4px 5px 7px 0px #558b2fa1;
+
+}
+.feature-cards img{
+    height: 6.5rem;
+}
+.feature-cards h3{
+    margin: 0.4rem 0;
+    font-size: 24px;
+}
+.buttonCard{
+    padding: 0.2rem 1rem;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background-color: #558B2F;
+    color: #fff;
+    margin: 1rem 0;
+}
+.buttonCard:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+
+/* bmi creation */
+.bmi-extention{
+    display: none; 
+    background: linear-gradient(to right, 
+    #093028
+    ,
+    #237a57);
+}
+.service-bmiName{
+    color: #fff;
+}
+.bmi-cover{
+    border: 2px solid;
+    border-radius: 16px;
+    overflow: hidden;
+    padding: 3px;
+    position: relative;
+    z-index: 33;
+    width: 95%;
+    box-shadow: 0px 0px 13px 1px;
+    background-color: #fff;
+}
+.bmi-cover::before{
+    content: "";
+    position: absolute;
+    top: -24%;
+    left: -18%;
+    height: 18rem;
+    width: 18rem;
+    border-radius: 50%;
+    background-color: #ff4f2c79;
+    z-index: -1;
+}
+.bmi-cover::after{
+    content: "";
+    position: absolute;
+    bottom: -11%;
+    right: -11%;
+    height: 7rem;
+    width: 7rem;
+    border-radius: 50%;
+    background-color: rgba(255, 0, 0, 0.568);
+    z-index: -1;
+}
+.cover-name{
+    padding: 0 2rem;
+    background-color: #558B2F;
+    color: #fff;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+.bmi-cover label{
+    font-size: 14px;
+}
+.user-input{
+    margin: 2.2rem 1.2rem;
+}
+.weight-form input::-webkit-outer-spin-button,
+.weight-form  input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.weight-form input{
+    width: 7.5rem;
+}
+#bmi-output{
+    padding: 0.2rem 1.8rem;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background-color: #558B2F;
+    color: #fff;
+    margin: 0 0 2.5rem 0;
+}
+#bmi-output:hover {
+    background-color: #000;
+    color: #fff;
+}
+.bmi-result{
+    width: 95%;
+    border: 2px solid;
+    border-radius: 16px;
+    overflow: hidden;
+    height: 310.10px;
+    position: relative;
+    padding: 3px;
+    position: relative;
+    box-shadow: 0px 0px 13px 1px;
+    background-color: #fff;
+    z-index: 12;
+}
+.bmi-result::before{
+    content: "";
+    position: absolute;
+    top: -24%;
+    left: -18%;
+    height: 18rem;
+    width: 18rem;
+    border-radius: 50%;
+    background-color: #ff4f2c79;
+    z-index: -1;
+}
+.bmi-result::after{
+    content: "";
+    position: absolute;
+    bottom: -11%;
+    right: -11%;
+    height: 7rem;
+    width: 7rem;
+    border-radius: 50%;
+    background-color: rgba(255, 0, 0, 0.568);
+    z-index: -1;
+}
+#report-stat{
+    font-size: 14px;
+}
+.user-data{
+    white-space: nowrap;
+    position: absolute;
+    bottom: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 14px;
+}
+.menu-bar i{
+    font-size: 2rem;
+    display: none;
+}
+.signup-line{
+    font-size: 12px;
+}
+#cnn299 , #cnn399{
+    color: #558B2F;
+    font-weight: 600;
+}
